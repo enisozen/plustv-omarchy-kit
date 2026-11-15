@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Name=D-Smart GO
+Comment=D-Smart GO Canlı TV, Spor, Film ve Dizi Platformu
+Keywords=dsmart;dsmartgo;d-smart;d-smart go;tv;canlı tv;spor;
+Exec=omarchy-launch-webapp "https://www.dsmartgo.com.tr"
+Terminal=false
+Type=Application
+Icon=dsmart-go
+StartupNotify=true
+StartupWMClass=chrome-www.dsmartgo.com.tr__-Default

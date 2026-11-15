@@ -40,9 +40,10 @@ An all-in-one Smart TV transformation kit for **Arch Linux** and **Omarchy (Hypr
 - **Application Windows Safe-Separation:** Normal desktop apps and windows open on Desktops 1–9 (Workspaces 2–10). Plus TV cannot be accidentally covered or moved.
 - **High-Visibility TV Cursor:** System-wide cursor size enlarged to **40px** (`HYPRCURSOR_SIZE=40`, `XCURSOR_SIZE=40`, and GNOME desktop interface cursor-size), making it effortless to see from across the living room.
 
-### 5. 🎬 12 Media Platform Integrations
+### 5. 🎬 13 Media Platform Integrations
 - Pre-configured shortcuts with high-resolution vector icons:
   - **beIN CONNECT / Digiturk**
+  - **D-Smart GO**
   - **Netflix**
   - **Amazon Prime Video**
   - **Apple TV+**

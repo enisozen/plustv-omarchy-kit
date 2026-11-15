@@ -28,6 +28,10 @@ private slots:
         QCOMPARE(backend.lastLaunchedCommand(),
                  QString("omarchy-launch-webapp \"https://www.beinconnect.com.tr\""));
 
+        QVERIFY(backend.launchById("dsmart-go"));
+        QCOMPARE(backend.lastLaunchedCommand(),
+                 QString("omarchy-launch-webapp \"https://www.dsmartgo.com.tr\""));
+
         QVERIFY(backend.launchById("spotify"));
         QCOMPARE(backend.lastLaunchedCommand(),
                  QString("omarchy-launch-webapp \"https://open.spotify.com/\""));
@@ -123,6 +127,9 @@ private slots:
         QVERIFY(backend.executeRemoteAction("launch", "netflix"));
         QCOMPARE(backend.category(), QString("all"));
         QCOMPARE(backend.lastLaunchedCommand(), QString("omarchy-launch-webapp \"https://www.netflix.com\""));
+
+        QVERIFY(backend.executeRemoteAction("launch", "dsmart-go"));
+        QCOMPARE(backend.lastLaunchedCommand(), QString("omarchy-launch-webapp \"https://www.dsmartgo.com.tr\""));
 
         // Power and Screen Actions
         QVERIFY(backend.executeRemoteAction("screen_toggle"));

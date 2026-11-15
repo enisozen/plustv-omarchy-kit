@@ -101,6 +101,18 @@ void Backend::refresh() {
             "omarchy-launch-webapp \"https://www.digiturk.com.tr\""
         },
         {
+            "dsmart-go",
+            "D-Smart GO",
+            tr("D-Smart live channels, sports, movies and series on demand"),
+            "CANLI TV • SPOR & DİZİ",
+            "live",
+            "qrc:/covers/dsmart-go.svg",
+            "#FF5500",
+            "#2B0E04",
+            {"D-Smart GO.desktop", "dsmart-go.desktop", "dsmart.desktop"},
+            "omarchy-launch-webapp \"https://www.dsmartgo.com.tr\""
+        },
+        {
             "tvplus",
             "TV+",
             tr("Turkcell TV+ live channels, movies and exclusive series"),
@@ -1542,6 +1554,7 @@ QByteArray Backend::buildRemoteHtmlPage() const {
     <div class="ch-grid">
       <button class="ch-btn" style="border-color:#9D4EDD" onclick="cmd('launch','bein-connect')">beIN CONNECT</button>
       <button class="ch-btn" style="border-color:#E30613" onclick="cmd('launch','digiturk')">Digiturk</button>
+      <button class="ch-btn" style="border-color:#FF5500" onclick="cmd('launch','dsmart-go')">D-Smart GO</button>
       <button class="ch-btn" style="border-color:#FFB703" onclick="cmd('launch','tvplus')">Turkcell TV+</button>
       <button class="ch-btn" style="border-color:#38BDF8" onclick="cmd('launch','apple-tv')">Apple TV+</button>
       <button class="ch-btn" style="border-color:#00A8E1" onclick="cmd('launch','prime-video')">Prime Video</button>

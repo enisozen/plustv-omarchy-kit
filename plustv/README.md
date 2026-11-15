@@ -1,6 +1,6 @@
 # Plus TV
 
-Smart TV and Media Hub launcher for Omarchy featuring widescreen cover cards for installed streaming and media platforms (Digiturk beIN CONNECT, Digiturk, Turkcell TV+, Apple TV+, Amazon Prime Video, Netflix, YouTube, Google Chrome, Apple Music, GeForce NOW).
+Smart TV and Media Hub launcher for Omarchy featuring widescreen cover cards for installed streaming and media platforms (Digiturk beIN CONNECT, Digiturk, D-Smart GO, Turkcell TV+, Apple TV+, Amazon Prime Video, Netflix, YouTube, Google Chrome, Apple Music, Spotify, YouTube Music, GeForce NOW).
 
 ## Shortcuts
 

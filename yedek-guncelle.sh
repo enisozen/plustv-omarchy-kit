@@ -65,8 +65,8 @@ ARCHIVE_WORK="$HOME/Work/plustv-omarchy-kit.tar.gz"
 ARCHIVE_DL="$HOME/Downloads/plustv-omarchy-kit.tar.gz"
 
 tar -czf "$ARCHIVE_WORK" -C "$(dirname "$KIT_DIR")" "$(basename "$KIT_DIR")"
-mkdir -p "$HOME/Downloads"
-cp -f "$ARCHIVE_WORK" "$ARCHIVE_DL"
+mkdir -p "$HOME/Downloads" 2>/dev/null || true
+cp -f "$ARCHIVE_WORK" "$ARCHIVE_DL" 2>/dev/null || true
 
 echo -e "\033[1;32m-> Taşınabilir kurulum paketi güncellendi!\033[0m"
 echo -e "   Klasör : $KIT_DIR"
